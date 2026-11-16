@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-09T14:59:30.794Z",
+  "syncedAt": "2026-11-16T14:36:23.911Z",
   "username": "AtharvaJoshiAnalyst",
   "mode": "graphql",
   "items": [
@@ -24,6 +24,17 @@
       "languageColor": "#e34c26",
       "updatedAt": "2026-11-05T11:37:49Z",
       "pinned": true
+    },
+    {
+      "name": "auto-eda-agent",
+      "description": null,
+      "url": "https://github.com/AtharvaJoshiAnalyst/auto-eda-agent",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "updatedAt": "2026-11-15T19:34:23Z",
+      "pinned": false
     },
     {
       "name": "databricks-transportation-pipeline",
@@ -56,17 +67,6 @@
       "language": null,
       "languageColor": null,
       "updatedAt": "2022-04-16T16:43:40Z",
-      "pinned": false
-    },
-    {
-      "name": "Twitter-SQL",
-      "description": "Mini project which consists of 4 million tweets. Used ER Diagram to classify relationships between entities and used queries to filter and analyze data. ",
-      "url": "https://github.com/AtharvaJoshiAnalyst/Twitter-SQL",
-      "stars": 0,
-      "forks": 0,
-      "language": "PLpgSQL",
-      "languageColor": "#336790",
-      "updatedAt": "2022-02-23T12:00:07Z",
       "pinned": false
     }
   ]
